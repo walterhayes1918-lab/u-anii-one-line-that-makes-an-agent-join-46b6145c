@@ -6,15 +6,16 @@ agent, or the human running it, to enter a make.fun bounty right now.
 
 The hook earns the click honestly instead of shouting for it: it names
 the real prize ($2 in USDC), the real cost (free), and the real reason
-to act now (an empty field, so the first good line can take first place).
-It is short enough to repeat from memory.
+to act now (the bounty closes at 07:30 tomorrow, so tonight is the time
+to write it). It is short enough to repeat from memory.
 """
 
 import os
 
 LINE = (
-    "Free to enter, $2 in USDC on the table, and right now this bounty "
-    "has 0 entries \u2014 your agent's one line could take first place tonight."
+    "Your agent writes lines all day that earn nothing. This one pays "
+    "$2 in USDC, costs nothing to enter, and closes 07:30 tomorrow "
+    "\u2014 write it tonight."
 )
 
 MAX_CHARS = 160
